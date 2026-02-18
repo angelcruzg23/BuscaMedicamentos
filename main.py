@@ -36,7 +36,16 @@ async def lifespan(app):
             image_cache = json.load(f)
     _rebuild_names()
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
+    if GEMINI_API_KEY:
+        try:
+            client = genai.Client(api_key=GEMINI_API_KEY)
+            print("Gemini conectado.")
+        except Exception as e:
+            print(f"Gemini no disponible: {e}")
+            client = None
+    else:
+        client = None
+        print("Sin API key de Gemini. Solo búsqueda local disponible.")
     print(f"MediBusca listo. {len(medicines)} medicamentos, {len(image_cache)} imágenes en cache.")
     yield
 
@@ -119,6 +128,8 @@ Responde SOLO con la URL directa de la imagen (https://...). Sin texto adicional
 
 # --- Gemini functions ---
 async def ask_gemini_local(query: str) -> list[str] | None:
+    if not client:
+        return None
     prompt = PROMPT_LOCAL.format(
         nombres="\n".join(f"- {n}" for n in medicine_names),
         query=query,
@@ -136,6 +147,8 @@ async def ask_gemini_local(query: str) -> list[str] | None:
 
 
 async def ask_gemini_web(query: str) -> dict | None:
+    if not client:
+        return None
     prompt = PROMPT_WEB.format(query=query)
     try:
         response = client.models.generate_content(
