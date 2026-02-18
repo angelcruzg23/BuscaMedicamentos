@@ -2,3 +2,4 @@ fastapi
 uvicorn
 google-genai
 httpx
+a2wsgi
