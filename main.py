@@ -25,28 +25,34 @@ client = None
 db_lock = threading.Lock()
 
 
-@asynccontextmanager
-async def lifespan(app):
-    global medicines, medicine_names, image_cache, client
-    with open(DATA_PATH, encoding="utf-8") as f:
-        medicines = json.load(f)
-    # Cargar cache de imágenes
-    if IMAGES_CACHE_PATH.exists():
-        with open(IMAGES_CACHE_PATH, encoding="utf-8") as f:
-            image_cache = json.load(f)
-    _rebuild_names()
-
-    if GEMINI_API_KEY:
+def _get_client():
+    """Inicialización lazy del cliente Gemini (solo al primer uso)."""
+    global client
+    if client is None and GEMINI_API_KEY:
         try:
             client = genai.Client(api_key=GEMINI_API_KEY)
             print("Gemini conectado.")
         except Exception as e:
             print(f"Gemini no disponible: {e}")
-            client = None
-    else:
-        client = None
-        print("Sin API key de Gemini. Solo búsqueda local disponible.")
-    print(f"MediBusca listo. {len(medicines)} medicamentos, {len(image_cache)} imágenes en cache.")
+    return client
+
+
+def _init_data():
+    """Carga datos al arrancar. Compatible con WSGI y ASGI."""
+    global medicines, image_cache
+    if not medicines:
+        with open(DATA_PATH, encoding="utf-8") as f:
+            medicines = json.load(f)
+        if IMAGES_CACHE_PATH.exists():
+            with open(IMAGES_CACHE_PATH, encoding="utf-8") as f:
+                image_cache = json.load(f)
+        _rebuild_names()
+        print(f"MediBusca listo. {len(medicines)} medicamentos, {len(image_cache)} imágenes en cache.")
+
+
+@asynccontextmanager
+async def lifespan(app):
+    _init_data()
     yield
 
 
@@ -73,6 +79,9 @@ def _save_image_cache():
 
 
 app = FastAPI(title="MediBusca", lifespan=lifespan)
+
+# Inicializar datos inmediatamente (para WSGI donde lifespan no se ejecuta)
+_init_data()
 
 
 # --- Prompts ---
@@ -128,14 +137,15 @@ Responde SOLO con la URL directa de la imagen (https://...). Sin texto adicional
 
 # --- Gemini functions ---
 async def ask_gemini_local(query: str) -> list[str] | None:
-    if not client:
+    c = _get_client()
+    if not c:
         return None
     prompt = PROMPT_LOCAL.format(
         nombres="\n".join(f"- {n}" for n in medicine_names),
         query=query,
     )
     try:
-        response = client.models.generate_content(model="gemini-2.0-flash", contents=prompt)
+        response = c.models.generate_content(model="gemini-2.0-flash", contents=prompt)
         answer = response.text.strip()
         print(f"Gemini local: '{query}' → '{answer}'")
         if answer == "NINGUNO":
@@ -147,11 +157,12 @@ async def ask_gemini_local(query: str) -> list[str] | None:
 
 
 async def ask_gemini_web(query: str) -> dict | None:
-    if not client:
+    c = _get_client()
+    if not c:
         return None
     prompt = PROMPT_WEB.format(query=query)
     try:
-        response = client.models.generate_content(
+        response = c.models.generate_content(
             model="gemini-2.0-flash",
             contents=prompt,
             config=types.GenerateContentConfig(
@@ -231,9 +242,12 @@ async def ask_gemini_image(nombre: str) -> str | None:
         return url
 
     # Método 2: Gemini con Google Search como fallback
+    c = _get_client()
+    if not c:
+        return None
     prompt = PROMPT_IMAGE.format(nombre=nombre)
     try:
-        response = client.models.generate_content(
+        response = c.models.generate_content(
             model="gemini-2.0-flash",
             contents=prompt,
             config=types.GenerateContentConfig(
