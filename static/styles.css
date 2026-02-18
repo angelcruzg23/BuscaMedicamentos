@@ -1,0 +1,730 @@
+/* === Reset & Base === */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green-dark: #1B5E20;
+  --green-mid: #2E7D32;
+  --green-light: #388E3C;
+  --green-bg: #E8F5E9;
+  --white: #FFFFFF;
+  --gray-light: #F5F5F5;
+  --gray: #616161;
+  --gray-dark: #212121;
+  --text: #111111;
+  --red: #B71C1C;
+  --focus: #1565C0;
+  --shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+html {
+  font-size: 20px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--gray-light);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* === Screen-reader only === */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* === Skip Link === */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  background: var(--focus);
+  color: var(--white);
+  padding: 0.6rem 1.2rem;
+  border-radius: 0 0 8px 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  z-index: 100;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* === Global Focus === */
+*:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* === Reduced Motion === */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* === App Container (mobile-first, max 540px) === */
+.app-container {
+  max-width: 540px;
+  margin: 0 auto;
+  background: var(--white);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+}
+
+/* === Header === */
+.header {
+  background: var(--green-dark);
+  color: var(--white);
+  padding: 1rem 1.2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-icon {
+  background: var(--white);
+  color: var(--green-dark);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-btn {
+  background: transparent;
+  color: var(--white);
+  border: 2px solid rgba(255,255,255,0.5);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 48px;
+  min-width: 48px;
+}
+
+.nav-btn.active,
+.nav-btn:hover {
+  background: rgba(255,255,255,0.25);
+  border-color: var(--white);
+}
+
+/* === Main === */
+.main {
+  flex: 1;
+  padding: 1.5rem 1.2rem;
+}
+
+/* === Search Section === */
+.search-section {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.search-section h1 {
+  font-size: 1.6rem;
+  color: var(--green-dark);
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  color: var(--gray);
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.search-hint {
+  color: var(--gray);
+  font-size: 0.85rem;
+  margin-top: 0.6rem;
+  font-style: italic;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.9rem 1rem;
+  font-size: 1.1rem;
+  border: 3px solid var(--gray);
+  border-radius: 12px;
+  outline: none;
+  color: var(--text);
+  background: var(--white);
+  min-height: 52px;
+}
+
+.search-input::placeholder {
+  color: var(--gray);
+}
+
+.search-input:focus {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.25);
+}
+
+.search-btn {
+  background: var(--green-dark);
+  color: var(--white);
+  border: none;
+  padding: 0.9rem 1.5rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  min-height: 52px;
+  min-width: 52px;
+  white-space: nowrap;
+}
+
+.search-btn:hover,
+.search-btn:focus-visible {
+  background: var(--green-light);
+}
+
+/* === Results === */
+.results-section {
+  margin-top: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+/* === Suggestion Cards (Paso 1) === */
+.suggestions-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-bottom: 0.8rem;
+}
+
+.suggestion-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 3px solid var(--green-bg);
+  border-radius: 14px;
+  margin-bottom: 0.8rem;
+  cursor: pointer;
+  background: var(--white);
+  min-height: 100px;
+  width: 100%;
+  text-align: left;
+}
+
+.suggestion-card:hover,
+.suggestion-card:focus-visible {
+  border-color: var(--green-dark);
+  box-shadow: var(--shadow);
+}
+
+.suggestion-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: var(--green-bg);
+  flex-shrink: 0;
+}
+
+.suggestion-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.suggestion-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.suggestion-active {
+  font-size: 0.85rem;
+  color: var(--gray);
+  font-style: italic;
+}
+
+.suggestion-pres {
+  font-size: 0.85rem;
+  color: var(--gray-dark);
+}
+
+.suggestion-price {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.suggestion-desde {
+  font-size: 0.75rem;
+  color: var(--gray);
+}
+
+.suggestion-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.suggestion-arrow {
+  font-size: 1.8rem;
+  color: var(--gray);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+/* === Medicine Card (Detalle) === */
+.medicine-card {
+  background: var(--white);
+  border: 3px solid var(--green-bg);
+  border-radius: 16px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.medicine-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--green-bg);
+}
+
+.medicine-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 16px;
+  object-fit: cover;
+  background: var(--green-bg);
+  flex-shrink: 0;
+}
+
+.medicine-info {
+  text-align: center;
+}
+
+.medicine-info h2 {
+  font-size: 1.35rem;
+  color: var(--green-dark);
+}
+
+.medicine-info .principio-activo {
+  color: var(--gray);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.medicine-info .presentacion {
+  color: var(--gray-dark);
+  font-size: 0.95rem;
+}
+
+.medicine-info .precio-min {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-top: 0.2rem;
+}
+
+/* === Pharmacy List === */
+.pharmacy-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 0;
+  border-bottom: 2px solid var(--gray-light);
+  gap: 0.6rem;
+}
+
+.pharmacy-item:last-child {
+  border-bottom: none;
+}
+
+.pharmacy-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.pharmacy-name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.pharmacy-meta {
+  font-size: 0.9rem;
+  color: var(--gray);
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 0.15rem;
+}
+
+.pharmacy-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  white-space: nowrap;
+}
+
+.pharmacy-price.best {
+  color: var(--green-dark);
+  background: var(--green-bg);
+  padding: 0.2rem 0.6rem;
+  border-radius: 8px;
+}
+
+.no-stock {
+  color: var(--red);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.call-btn {
+  background: var(--green-dark);
+  color: var(--white);
+  border: none;
+  padding: 0.6rem 1.1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 48px;
+  white-space: nowrap;
+}
+
+.call-btn:hover,
+.call-btn:focus-visible {
+  background: var(--green-light);
+}
+
+.call-btn.disabled {
+  background: var(--gray);
+  cursor: not-allowed;
+  pointer-events: none;
+  color: var(--white);
+}
+
+/* === Back Button === */
+.back-btn {
+  background: none;
+  border: 2px solid var(--green-dark);
+  color: var(--green-dark);
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 10px;
+  min-height: 48px;
+}
+
+.back-btn:hover,
+.back-btn:focus-visible {
+  background: var(--green-bg);
+}
+
+/* === Sort Bar === */
+.sort-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--green-bg);
+}
+
+.sort-label {
+  font-size: 0.9rem;
+  color: var(--gray);
+  font-weight: 600;
+}
+
+.sort-btn {
+  background: var(--gray-light);
+  border: 2px solid transparent;
+  padding: 0.45rem 1rem;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--gray-dark);
+  min-height: 44px;
+}
+
+.sort-btn.active {
+  background: var(--green-bg);
+  border-color: var(--green-dark);
+  color: var(--green-dark);
+}
+
+.sort-btn:hover,
+.sort-btn:focus-visible {
+  border-color: var(--green-dark);
+}
+
+/* === AI Banner === */
+.ai-banner {
+  background: #FFF8E1;
+  border: 2px solid #F57F17;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: var(--gray-dark);
+  line-height: 1.5;
+}
+
+/* === Web Result (internet search) === */
+.web-result-banner {
+  background: #E3F2FD;
+  border: 2px solid #1565C0;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: var(--gray-dark);
+  line-height: 1.5;
+}
+
+.web-badge {
+  font-size: 1.3rem;
+  margin-right: 0.3rem;
+}
+
+.web-card {
+  border-color: #1565C0;
+}
+
+.web-icon {
+  font-size: 3rem;
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  background: #E3F2FD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.web-desc {
+  color: var(--gray);
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+}
+
+.web-price-section {
+  background: var(--gray-light);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.web-price-label {
+  font-size: 0.9rem;
+  color: var(--gray);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.web-price-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.web-price-note {
+  font-size: 0.8rem;
+  color: var(--gray);
+  margin-top: 0.3rem;
+  font-style: italic;
+}
+
+.web-source {
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin-top: 0.8rem;
+  word-break: break-all;
+}
+
+.web-source-link {
+  color: #1565C0;
+  text-decoration: underline;
+}
+
+.web-disclaimer {
+  background: #FFF8E1;
+  border: 2px solid #F57F17;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--gray-dark);
+  line-height: 1.5;
+}
+
+/* === No Results === */
+.no-results {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--gray-dark);
+}
+
+.no-results .icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.no-results p {
+  font-size: 1.1rem;
+}
+
+/* === Help Section === */
+.help-section {
+  margin-top: 1rem;
+}
+
+.help-section h2 {
+  color: var(--green-dark);
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.help-card {
+  background: var(--green-bg);
+  border-radius: 12px;
+  padding: 1.2rem 1.2rem 1.2rem 1.6rem;
+}
+
+.help-steps {
+  list-style: decimal;
+  padding-left: 0.5rem;
+}
+
+.help-steps li {
+  margin-bottom: 0.7rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.help-steps li:last-child {
+  margin-bottom: 0;
+}
+
+/* === Footer === */
+.footer {
+  background: var(--green-dark);
+  color: var(--white);
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: auto;
+}
+
+.footer a {
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  text-decoration-thickness: 3px;
+}
+
+.footer-small {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-top: 0.3rem;
+}
+
+/* === Loading === */
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: var(--gray);
+  font-size: 1.15rem;
+}
+
+.loading::after {
+  content: "";
+  display: inline-block;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-left: 0.5rem;
+  border: 3px solid var(--gray);
+  border-top-color: var(--green-dark);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading::after {
+    animation: none;
+    border-top-color: var(--gray);
+  }
+}

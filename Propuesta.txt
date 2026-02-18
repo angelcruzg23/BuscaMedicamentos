@@ -1,0 +1,76 @@
+Actúa como un senior Python full-stack developer.
+
+Genera un Proof of Concept (PoC) COMPLETO de una aplicación web para comparar precios de medicamentos en farmacias cercanas, enfocada en personas de la tercera edad.
+
+OBJETIVO
+Crear una app simple donde el usuario busca un medicamento y ve precios de distintas farmacias con opción de llamar.
+
+ALCANCE
+Esto es solo un PoC.
+NO usar servicios externos.
+NO autenticación.
+NO base de datos real.
+Usar datos mock en JSON.
+
+STACK REQUERIDO
+Backend: Python + FastAPI
+Frontend: HTML + CSS + JavaScript vanilla
+Servidor: Uvicorn
+Datos: JSON mock local
+Todo en un solo proyecto.
+
+UX PARA ADULTOS MAYORES
+- Tipografía grande
+- Alto contraste
+- Botones grandes
+- Diseño limpio
+- Muy intuitivo
+- Máximo 1–2 pasos
+
+FUNCIONALIDADES
+1) Campo de búsqueda de medicamento
+2) Mostrar resultados con:
+   - Imagen del medicamento
+   - Nombre farmacia
+   - Precio
+   - Distancia simulada
+   - Teléfono
+   - Botón "Llamar"
+3) Datos mock para al menos:
+   - Buscapina
+   - Acetaminofén
+   - Ibuprofeno
+4) Diseño responsive
+5) Página única (SPA simple)
+
+API ENDPOINTS
+- GET /medicines?q=nombre
+Devuelve resultados desde JSON mock.
+
+ENTREGABLES
+1) Estructura completa del proyecto
+2) Código FastAPI completo
+3) Frontend completo
+4) Archivo JSON con datos mock
+5) requirements.txt
+6) README con:
+   - instalación
+   - cómo correr el servidor
+   - cómo usar la app
+
+EXTRAS ÚTILES
+- Iconos simples
+- Colores amigables para adultos mayores
+- UI estilo app de salud
+
+IMPORTANTE
+- Código mínimo pero funcional
+- Nada de sobre-arquitectura
+- Nada de Docker
+- Nada de autenticación
+- Nada de tests
+- Mantenerlo simple
+
+Entrega TODO el proyecto listo para correr localmente.
+
+Tomar en cuenta el mockup.png y crear un plan primero para ver que vas a generar.

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>MediBusca - Compara precios de medicamentos</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a href="#searchInput" class="skip-link">Ir al buscador</a>
+
+  <div class="app-container">
+    <header class="header" role="banner">
+      <div class="header-content">
+        <div class="logo" aria-label="MediBusca - inicio">
+          <span class="logo-icon" aria-hidden="true">+</span>
+          <span class="logo-text">MediBusca</span>
+        </div>
+        <nav class="nav" aria-label="Navegación principal">
+          <button class="nav-btn active" onclick="goHome()" aria-current="page">Inicio</button>
+          <button class="nav-btn" onclick="showHelp()">Ayuda</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main" id="mainContent">
+      <section class="search-section" aria-label="Buscar medicamento">
+        <h1>Busca tu medicamento</h1>
+        <p class="subtitle">Compara precios en farmacias cercanas</p>
+        <form class="search-form" onsubmit="handleSearch(event)" role="search">
+          <label for="searchInput" class="sr-only">Nombre del medicamento</label>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Ej: Buscapina, Dolex..."
+            autocomplete="off"
+            aria-describedby="searchHint"
+          >
+          <button type="submit" class="search-btn" aria-label="Buscar medicamento">Buscar</button>
+        </form>
+        <p id="searchHint" class="search-hint">Escriba el nombre aunque no esté seguro, nosotros lo encontramos.</p>
+      </section>
+
+      <section id="results" class="results-section hidden" aria-live="polite" aria-label="Resultados de búsqueda">
+        <!-- Resultados dinámicos -->
+      </section>
+
+      <section id="helpSection" class="help-section hidden" aria-label="Instrucciones de uso">
+        <h2>Cómo usar MediBusca</h2>
+        <div class="help-card">
+          <ol class="help-steps">
+            <li>Escribe el nombre del medicamento en el campo de búsqueda.</li>
+            <li>Presiona el botón <strong>"Buscar"</strong>.</li>
+            <li>Selecciona el medicamento que necesitas de la lista.</li>
+            <li>Revisa los precios y la disponibilidad en farmacias cercanas.</li>
+            <li>Presiona <strong>"Llamar"</strong> para comunicarte con la farmacia.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <p>Línea de soporte: <a href="tel:+576013456789" aria-label="Llamar a soporte: 601 345 6789">601 345 6789</a></p>
+      <p class="footer-small">MediBusca &copy; 2026 - PoC</p>
+    </footer>
+  </div>
+
+  <!-- Región para anuncios al lector de pantalla -->
+  <div id="srAnnounce" class="sr-only" aria-live="assertive" aria-atomic="true"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

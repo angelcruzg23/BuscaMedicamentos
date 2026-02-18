@@ -1,0 +1,863 @@
+[
+  {
+    "id": 1,
+    "nombre": "Buscapina",
+    "principioActivo": "Hioscina",
+    "presentacion": "Tabletas 10mg x 10 unidades",
+    "imagen": "/api/imagen/Buscapina",
+    "precioMinimo": 8500,
+    "farmacias": [
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 8500,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 9200,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 9800,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 10500,
+        "distancia": "1.5 km",
+        "disponible": false,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Acetaminofén MK",
+    "principioActivo": "Acetaminofén",
+    "presentacion": "Tabletas 500mg x 20 unidades",
+    "imagen": "/api/imagen/Acetaminof%C3%A9n%20MK",
+    "precioMinimo": 3200,
+    "farmacias": [
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 3200,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 3500,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 3800,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Locatel",
+        "precio": 4100,
+        "distancia": "2.0 km",
+        "disponible": true,
+        "telefono": "+573041112233",
+        "lat": 4.642,
+        "lng": -74.092
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Dolex",
+    "principioActivo": "Acetaminofén",
+    "presentacion": "Tabletas 500mg x 16 unidades",
+    "imagen": "/api/imagen/Dolex",
+    "precioMinimo": 5800,
+    "farmacias": [
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 5800,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 6200,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 6500,
+        "distancia": "1.5 km",
+        "disponible": true,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      },
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 6900,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Dolex Gripa",
+    "principioActivo": "Acetaminofén + Fenilefrina",
+    "presentacion": "Tabletas x 12 unidades",
+    "imagen": "/api/imagen/Dolex%20Gripa",
+    "precioMinimo": 9200,
+    "farmacias": [
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 9200,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 9800,
+        "distancia": "1.5 km",
+        "disponible": true,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 10200,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Locatel",
+        "precio": 10800,
+        "distancia": "2.0 km",
+        "disponible": false,
+        "telefono": "+573041112233",
+        "lat": 4.642,
+        "lng": -74.092
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Ibuprofeno MK",
+    "principioActivo": "Ibuprofeno",
+    "presentacion": "Tabletas 400mg x 10 unidades",
+    "imagen": "/api/imagen/Ibuprofeno%20MK",
+    "precioMinimo": 4500,
+    "farmacias": [
+      {
+        "nombre": "Cruz Verde",
+        "precio": 4500,
+        "distancia": "1.5 km",
+        "disponible": true,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 5000,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 5200,
+        "distancia": "0.8 km",
+        "disponible": false,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 5500,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Advil",
+    "principioActivo": "Ibuprofeno",
+    "presentacion": "Cápsulas 200mg x 10 unidades",
+    "imagen": "/api/imagen/Advil",
+    "precioMinimo": 8900,
+    "farmacias": [
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 8900,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 9400,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Locatel",
+        "precio": 9800,
+        "distancia": "2.0 km",
+        "disponible": true,
+        "telefono": "+573041112233",
+        "lat": 4.642,
+        "lng": -74.092
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 10200,
+        "distancia": "1.5 km",
+        "disponible": false,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Losartán",
+    "principioActivo": "Losartán potásico",
+    "presentacion": "Tabletas 50mg x 30 unidades",
+    "imagen": "/api/imagen/Losart%C3%A1n",
+    "precioMinimo": 12500,
+    "farmacias": [
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 12500,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 13800,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 14200,
+        "distancia": "1.5 km",
+        "disponible": true,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      },
+      {
+        "nombre": "Locatel",
+        "precio": 15000,
+        "distancia": "2.0 km",
+        "disponible": true,
+        "telefono": "+573041112233",
+        "lat": 4.642,
+        "lng": -74.092
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Metformina",
+    "principioActivo": "Metformina",
+    "presentacion": "Tabletas 850mg x 30 unidades",
+    "imagen": "/api/imagen/Metformina",
+    "precioMinimo": 8200,
+    "farmacias": [
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 8200,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 9000,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 9500,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 9800,
+        "distancia": "1.5 km",
+        "disponible": false,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Omeprazol",
+    "principioActivo": "Omeprazol",
+    "presentacion": "Cápsulas 20mg x 10 unidades",
+    "imagen": "/api/imagen/Omeprazol",
+    "precioMinimo": 4800,
+    "farmacias": [
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 4800,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 5200,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 5600,
+        "distancia": "1.5 km",
+        "disponible": true,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      },
+      {
+        "nombre": "Locatel",
+        "precio": 5900,
+        "distancia": "2.0 km",
+        "disponible": true,
+        "telefono": "+573041112233",
+        "lat": 4.642,
+        "lng": -74.092
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Loratadina",
+    "principioActivo": "Loratadina",
+    "presentacion": "Tabletas 10mg x 10 unidades",
+    "imagen": "/api/imagen/Loratadina",
+    "precioMinimo": 3500,
+    "farmacias": [
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 3500,
+        "distancia": "0.8 km",
+        "disponible": true,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 3900,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 4200,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 4500,
+        "distancia": "1.5 km",
+        "disponible": true,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Naproxeno",
+    "principioActivo": "Naproxeno sódico",
+    "presentacion": "Tabletas 250mg x 10 unidades",
+    "imagen": "/api/imagen/Naproxeno",
+    "precioMinimo": 4200,
+    "farmacias": [
+      {
+        "nombre": "Cruz Verde",
+        "precio": 4200,
+        "distancia": "1.5 km",
+        "disponible": true,
+        "telefono": "+573039876543",
+        "lat": 4.66,
+        "lng": -74.077
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 4600,
+        "distancia": "0.3 km",
+        "disponible": true,
+        "telefono": "+573001234567",
+        "lat": 4.6482,
+        "lng": -74.0879
+      },
+      {
+        "nombre": "Farmacia Colsubsidio",
+        "precio": 5000,
+        "distancia": "0.8 km",
+        "disponible": false,
+        "telefono": "+573017654321",
+        "lat": 4.651,
+        "lng": -74.0835
+      },
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 5100,
+        "distancia": "1.2 km",
+        "disponible": true,
+        "telefono": "+573024567890",
+        "lat": 4.6555,
+        "lng": -74.0802
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "Mieltertos Jarabe",
+    "principioActivo": "Totumo, Sauco y Eucalipto",
+    "presentacion": "Jarabe 240ml",
+    "imagen": "/api/imagen/Mieltertos%20Jarabe",
+    "precioMinimo": 25000,
+    "farmacias": [
+      {
+        "nombre": "Farmatodo",
+        "precio": 25000,
+        "disponible": true,
+        "telefono": "+5717432100",
+        "direccion": "Carrera 13 #27-08, Bogotá",
+        "distancia": "2.1 km",
+        "lat": 4.659722399732151,
+        "lng": -74.0828381115933
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 27500,
+        "disponible": true,
+        "telefono": "+576014865000",
+        "direccion": "Carrera 11 # 82-71 Local 256, Bogotá",
+        "distancia": "1.0 km",
+        "lat": 4.637646451407062,
+        "lng": -74.07343288655976
+      },
+      {
+        "nombre": "Droguerías Colsubsidio",
+        "precio": 28850,
+        "disponible": false,
+        "telefono": "+576017450999",
+        "direccion": "No especificada",
+        "distancia": "N/A",
+        "lat": 4.6484509918540375,
+        "lng": -74.08264928072057
+      },
+      {
+        "nombre": "Droguería La Rebaja",
+        "precio": 27900,
+        "disponible": true,
+        "telefono": "+573115141095",
+        "direccion": "Carrera 75 #23g-35, Bogotá",
+        "distancia": "N/A",
+        "lat": 4.637806018991022,
+        "lng": -74.07003989259486
+      },
+      {
+        "nombre": "Locatel",
+        "precio": 29000,
+        "disponible": true,
+        "telefono": "+57018000128881",
+        "direccion": "Carrera 30 con calle 19, Bogotá",
+        "distancia": "2.2 km",
+        "lat": 4.638972918634148,
+        "lng": -74.0967416858712
+      },
+      {
+        "nombre": "Droguerías Cafam",
+        "precio": 29900,
+        "disponible": true,
+        "telefono": "+576013077011",
+        "direccion": "Avenida Carrera 68 # 90 - 88 C.C. Floresta Colombia Cundinamarca Bogotá",
+        "distancia": "N/A",
+        "lat": 4.641959237199093,
+        "lng": -74.08901415297832
+      }
+    ],
+    "origen": "web"
+  },
+  {
+    "id": 13,
+    "nombre": "Dolorsin Fem",
+    "principioActivo": "Ibuprofeno 400mg + N-butilbromuro de Hioscina 20mg",
+    "presentacion": "Cápsulas x 4, x 10, x 36 o x 40",
+    "imagen": "/api/imagen/Dolorsin%20Fem",
+    "precioMinimo": 9700,
+    "farmacias": [
+      {
+        "nombre": "Farmatodo",
+        "precio": 97400,
+        "disponible": true,
+        "telefono": "+573103152400",
+        "direccion": "Varias sedes en Bogotá",
+        "distancia": "Consultar disponibilidad y distancia en la web",
+        "lat": 4.6346917862703805,
+        "lng": -74.07950456539936
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 95000,
+        "disponible": true,
+        "telefono": "+57018000910500",
+        "direccion": "Varias sedes en Bogotá",
+        "distancia": "Consultar disponibilidad y distancia en la web",
+        "lat": 4.656618913332885,
+        "lng": -74.08909122395545
+      },
+      {
+        "nombre": "Droguerías Cafam",
+        "precio": 9700,
+        "disponible": true,
+        "telefono": "+57018000128444",
+        "direccion": "Varias sedes en Bogotá",
+        "distancia": "Consultar disponibilidad y distancia en la web",
+        "lat": 4.6603060374235366,
+        "lng": -74.07960720618532
+      },
+      {
+        "nombre": "Locatel",
+        "precio": 97500,
+        "disponible": true,
+        "telefono": "+573164707137",
+        "direccion": "Varias sedes en Bogotá",
+        "distancia": "Consultar disponibilidad y distancia en la web",
+        "lat": 4.654216620385122,
+        "lng": -74.09211298265255
+      },
+      {
+        "nombre": "Droguería La Rebaja",
+        "precio": 95310,
+        "disponible": true,
+        "telefono": "018000939900",
+        "direccion": "Varias sedes en Bogotá",
+        "distancia": "Consultar disponibilidad y distancia en la web",
+        "lat": 4.663091693954124,
+        "lng": -74.08548075950303
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 87915,
+        "disponible": true,
+        "telefono": "No disponible",
+        "direccion": "Consultar disponibilidad y dirección en la web",
+        "distancia": "Consultar disponibilidad y distancia en la web",
+        "lat": 4.650809959059261,
+        "lng": -74.07898176436372
+      }
+    ],
+    "origen": "web"
+  },
+  {
+    "id": 14,
+    "nombre": "Enterogermina Suspensión Oral",
+    "principioActivo": "Esporas de Bacillus Clausii",
+    "presentacion": "Suspensión oral 2000 millones/5ml x 10 frascos bebibles",
+    "imagen": "/api/imagen/Enterogermina%20Suspensi%C3%B3n%20Oral",
+    "precioMinimo": 62000,
+    "farmacias": [
+      {
+        "nombre": "Farmatodo",
+        "precio": 68900,
+        "disponible": true,
+        "telefono": "+576017432100",
+        "direccion": "Av. Calle 100 Nº 19A -10, Bogotá",
+        "distancia": "2.1 km",
+        "lat": 4.652819740426911,
+        "lng": -74.07396919391358
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 68900,
+        "disponible": true,
+        "telefono": "+576014865000",
+        "direccion": "Calle 23B # 66 - 46, Bogotá",
+        "distancia": "5.0 km",
+        "lat": 4.658896724645786,
+        "lng": -74.08380449747301
+      },
+      {
+        "nombre": "Droguerías Cafam",
+        "precio": 70320,
+        "disponible": true,
+        "telefono": "+576016505222",
+        "direccion": "Avenida Carrera 68 # 90 - 88 C.C. Floresta, Bogotá",
+        "distancia": "7.0 km",
+        "lat": 4.655687370156585,
+        "lng": -74.09941513927234
+      },
+      {
+        "nombre": "Droguerías La Rebaja",
+        "precio": 65000,
+        "disponible": true,
+        "telefono": "+573115141095",
+        "direccion": "Carrera 10 No. 11-01/03, Bogotá",
+        "distancia": "1.0 km",
+        "lat": 4.655349243760832,
+        "lng": -74.07938100101542
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 62000,
+        "disponible": true,
+        "telefono": "+576018400139",
+        "direccion": "Calle 80 no.89a-40 centro ccial primavera local 108, Bogotá",
+        "distancia": "9.3 km",
+        "lat": 4.6623690412923535,
+        "lng": -74.0784645699016
+      },
+      {
+        "nombre": "Colsubsidio",
+        "precio": 72000,
+        "disponible": true,
+        "telefono": "+576017450999",
+        "direccion": "Servicios de Salud, Bogotá",
+        "distancia": "3.0 km",
+        "lat": 4.641959087976274,
+        "lng": -74.07877905991785
+      }
+    ],
+    "origen": "web"
+  },
+  {
+    "id": 15,
+    "nombre": "Sal de Frutas Lua Original",
+    "principioActivo": "Bicarbonato de Sodio, Ácido Tartárico, Ácido Cítrico",
+    "presentacion": "Caja x 8 sobres o Caja x 26 sobres",
+    "imagen": "https://www.farmatodo.com.co/media/catalog/product/cache/1/small_image/228x/17f82f742ffe127ab7bab349877ca2f4/7/7/7702003001258_1.jpg",
+    "precioMinimo": 23700,
+    "farmacias": [
+      {
+        "nombre": "Farmatodo",
+        "precio": 25250,
+        "disponible": true,
+        "telefono": "+573009112000",
+        "direccion": "Av. Boyacá # 72-35, Bogotá",
+        "distancia": "5.0 km",
+        "lat": 4.645254223341413,
+        "lng": -74.0709245360551
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 23700,
+        "disponible": true,
+        "telefono": "+573009112000",
+        "direccion": "Cra. 15 # 124-30, Bogotá",
+        "distancia": "2.5 km",
+        "lat": 4.657903338801334,
+        "lng": -74.08158687475019
+      },
+      {
+        "nombre": "Droguerías Cafam",
+        "precio": 24500,
+        "disponible": true,
+        "telefono": "+573176370441",
+        "direccion": "Cl. 51 #7-70, Bogotá",
+        "distancia": "3.2 km",
+        "lat": 4.650035748080082,
+        "lng": -74.08941540017224
+      },
+      {
+        "nombre": "Drogas La Rebaja",
+        "precio": 23760,
+        "disponible": true,
+        "telefono": "018000939900",
+        "direccion": "Carrera 7 # 24-89, Bogotá",
+        "distancia": "1.8 km",
+        "lat": 4.6516495830193545,
+        "lng": -74.098116423567
+      },
+      {
+        "nombre": "Colsubsidio",
+        "precio": 24000,
+        "disponible": true,
+        "telefono": "+577450999",
+        "direccion": "Ak. 68 #49A-47, Bogotá",
+        "distancia": "4.1 km",
+        "lat": 4.637878458706662,
+        "lng": -74.0714888117957
+      },
+      {
+        "nombre": "Locatel Colombia",
+        "precio": 25250,
+        "disponible": true,
+        "telefono": "+573176370441",
+        "direccion": "Calle 80 # 69Q-45, Bogotá",
+        "distancia": "6.3 km",
+        "lat": 4.660570654760267,
+        "lng": -74.08628771495215
+      }
+    ],
+    "origen": "web"
+  },
+  {
+    "id": 16,
+    "nombre": "Buscapina Compositum NF",
+    "principioActivo": "Butilbromuro de Hioscina 10 mg / Acetaminofén 325 mg",
+    "presentacion": "Tabletas recubiertas x 20",
+    "imagen": "https://www.farmatodo.com.co/arquivos/ids/169499-300-300/7702057018025-1.jpg?v=638275997474200000",
+    "precioMinimo": 21000,
+    "farmacias": [
+      {
+        "nombre": "Farmatodo",
+        "precio": 22500,
+        "disponible": true,
+        "telefono": "+573103150435",
+        "direccion": "Cl. 53 #25-26, Bogotá",
+        "distancia": "2.5 km",
+        "lat": 4.639785372337288,
+        "lng": -74.07043074011787
+      },
+      {
+        "nombre": "Cruz Verde",
+        "precio": 21000,
+        "disponible": true,
+        "telefono": "+573009123000",
+        "direccion": "Av. Caracas #32-45, Bogotá",
+        "distancia": "1.8 km",
+        "lat": 4.645261810053701,
+        "lng": -74.0744874778573
+      },
+      {
+        "nombre": "Droguerías La Rebaja",
+        "precio": 22200,
+        "disponible": true,
+        "telefono": "+57018000939900",
+        "direccion": "Cra. 15 #80-44, Bogotá",
+        "distancia": "3.1 km",
+        "lat": 4.638581625755709,
+        "lng": -74.09992908265612
+      },
+      {
+        "nombre": "Colsubsidio",
+        "precio": 23000,
+        "disponible": true,
+        "telefono": "+577450999",
+        "direccion": "Calle 26 #69b-96, Bogotá",
+        "distancia": "5.2 km",
+        "lat": 4.647057512160855,
+        "lng": -74.08706292286173
+      },
+      {
+        "nombre": "Droguería La Economía",
+        "precio": 21500,
+        "disponible": true,
+        "telefono": "+573107707777",
+        "direccion": "Av. 68 #98a-25, Bogotá",
+        "distancia": "6.8 km",
+        "lat": 4.660358528162022,
+        "lng": -74.07581237612177
+      },
+      {
+        "nombre": "Droguerías Cafam",
+        "precio": 22800,
+        "disponible": true,
+        "telefono": "+576016505222",
+        "direccion": "Av. Boyacá #49a-44, Bogotá",
+        "distancia": "4.5 km",
+        "lat": 4.640085637417064,
+        "lng": -74.09003012695428
+      }
+    ],
+    "origen": "web"
+  }
+]
